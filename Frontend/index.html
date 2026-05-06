@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your Perfect Shade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- SPLASH SCREEN -->
+        <div class="screen-content splash-screen">
+            <h1 class="mt-3">ToothCare AI</h1>
+            <p>Find Your Perfect Shade</p>
+            
+            <div style="margin-top: auto; margin-bottom: 40px;">
+                <div class="loader" style="margin: 0 auto; width: 40px; height: 40px; border-width: 4px;"></div>
+                <p class="mt-2 text-white">Initializing...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN Navigation script limits direct access -->
+    <script src="main.js"></script>
+    <script>
+        // Splash logic timeout
+        setTimeout(() => {
+            const user = localStorage.getItem('loggedInUser');
+            if (user) {
+                window.location.href = 'home.html';
+            } else {
+                window.location.href = 'login.html';
+            }
+        }, 2000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Perfect Shade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="screen-content" style="padding-top: 60px;">
+            <div class="text-center mb-3">
+                <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #0ea5e9, #3b82f6); border-radius: 20px; margin: 0 auto 20px;"></div>
+                <h1>Welcome Back</h1>
+                <p class="mt-1">Sign in to your dashboard</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" required placeholder="name@dental.com">
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="password" required placeholder="••••••••">
+                </div>
+
+                <div id="statusAlert" class="alert hidden"></div>
+
+                <button type="submit" class="btn-primary mt-2" id="loginBtn">
+                    <span id="btnText">Sign In</span>
+                    <div id="btnLoader" class="loader hidden"></div>
+                </button>
+            </form>
+
+            <button class="btn-secondary mt-2" onclick="window.location.href='signup.html'">Create New Account</button>
+        </div>
+    </div>
+
+    <!-- MAIN Navigation Script protects routes -->
+    <script src="main.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

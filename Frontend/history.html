@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>History - Perfect Shade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <div class="app-container">
+        <div class="top-bar">
+            <div style="font-weight: 700; font-size: 18px; color: #0ea5e9;">History</div>
+            <button onclick="logout()" style="background:none; border:none; color: #ef4444; font-weight:600; cursor:pointer;">Logout</button>
+        </div>
+        
+        <div class="screen-content">
+            <h1 class="mb-1">Past Scans</h1>
+            <p class="mb-3">Review previously analyzed shade matches.</p>
+            
+            <div style="background-color: #f8fafc; padding: 20px; border-radius: 16px; border: 1px solid #e2e8f0;">
+                <h2 style="font-size: 14px; margin-bottom: 8px;">Recent Activity</h2>
+                <div style="padding: 12px; background: white; border-radius: 8px; margin-bottom: 8px; display: flex; justify-content: space-between;">
+                    <span style="font-weight: 600; font-size: 14px;">Patient #001</span>
+                    <span style="color: #10b981; font-weight: bold; font-size: 14px;">A2</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOTTOM NAVIGATION -->
+        <div class="bottom-nav">
+            <a href="home.html" class="nav-item" id="nav-home">
+                <span class="nav-icon">&#127968;</span>
+                <span>Home</span>
+            </a>
+            <a href="patients.html" class="nav-item" id="nav-patients">
+                <span class="nav-icon">&#128101;</span>
+                <span>Patients</span>
+            </a>
+            <a href="capture.html" class="nav-item" id="nav-capture">
+                <span class="nav-icon" style="font-size: 30px; color: #3b82f6; margin-top: -10px;">&#128247;</span>
+                <span>Capture</span>
+            </a>
+            <a href="history.html" class="nav-item" id="nav-history">
+                <span class="nav-icon">&#128343;</span>
+                <span>History</span>
+            </a>
+            <a href="settings.html" class="nav-item" id="nav-settings">
+                <span class="nav-icon">&#9881;</span>
+                <span>Settings</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

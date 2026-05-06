@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result - Perfect Shade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <div class="app-container">
+        <div class="top-bar">
+            <button class="back-btn" onclick="window.location.href='home.html'">&#8592;</button>
+            <div style="font-weight: 600;">Results</div>
+            <div style="width: 24px;"></div>
+        </div>
+        
+        <div class="screen-content">
+            <h1 class="mb-1 text-center">Analysis Complete</h1>
+
+            <div class="result-card">
+                <p style="color: rgba(255,255,255,0.9); font-weight: 600; text-transform: uppercase; font-size: 14px;">VITA Classical Match</p>
+                <!-- Filled dynamically via JS -->
+                <span class="shade-value" id="shadeDisplay">--</span>
+                <span class="conf" id="confidenceDisplay">Confidence: --</span>
+            </div>
+
+            <div style="background-color: #f8fafc; padding: 20px; border-radius: 16px; margin-top: 30px; border: 1px solid #e2e8f0;">
+                <h2 style="font-size: 16px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+                    <span style="color: #3b82f6;">&#9432;</span> AI Notes
+                </h2>
+                <p style="font-size: 14px; margin-bottom: 8px;">&bull; High confidence match detected</p>
+                <p style="font-size: 14px; margin-bottom: 8px;">&bull; Base hue corresponds to reddish-brown</p>
+                <p style="font-size: 14px;">&bull; Suitable for generic ceramics</p>
+            </div>
+
+            <div style="margin-top: auto;">
+                <button class="btn-primary mb-2" onclick="window.location.href='capture.html'">Analyze Another Image</button>
+                <button class="btn-secondary" onclick="window.location.href='home.html'">Back to Dashboard</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Load the results securely from LocalStorage
+        const result = localStorage.getItem('shadeResult');
+        const conf = localStorage.getItem('shadeConfidence');
+
+        if (result) {
+            document.getElementById('shadeDisplay').textContent = result;
+            document.getElementById('confidenceDisplay').textContent = 'Confidence: ' + (conf || 'N/A');
+        } else {
+            // Guard against direct visiting:
+            window.location.href = 'home.html';
+        }
+    </script>
+</body>
+</html>
